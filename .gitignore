@@ -1,0 +1,68 @@
+# Fichier .gitignore pour l'explorateur de fichiers Python
+
+### Environnements virtuels ###
+.venv/
+venv/
+env/
+bin/
+lib/
+include/
+pyvenv.cfg
+pythonenv*
+
+### IDE ###
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+### Fichiers système ###
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### Python ###
+# Fichiers compilés
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Cache et fichiers temporaires
+.pytest_cache/
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Installateurs
+*.exe
+*.msi
+
+# Fichiers de configuration locaux
+*.local
+*.env
+.env/
+secrets.py
+
+# Fichiers de sauvegarde
+*.bak
+*.tmp
+*~
+
+# Fichiers de données
+*.db
+*.sqlite
+
+# Fichiers de journalisation
+*.log
+logs/
+
+### Spécifique au projet ###
+# Exclure les captures d'écran de test (conservé screenshot.png pour le README)
+/screenshot-*.png
+
+# Conserver le dossier icons/ mais exclure les fichiers cachés
+/icons/.DS_Store
+/icons/Thumbs.db
